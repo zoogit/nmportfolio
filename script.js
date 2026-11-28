@@ -90,6 +90,7 @@ function selectCaseStudy(selectedCase) {
     const isSelected = panel.dataset.casePanel === selectedCase;
     panel.classList.toggle('is-active', isSelected);
     panel.hidden = !isSelected;
+    if (!isSelected) panel.querySelector('.thunder-feature video')?.pause();
   });
 
   caseJumpLinks.forEach((item) => {
@@ -358,7 +359,7 @@ const imageViewerImage = imageViewer?.querySelector('img');
 const imageViewerVideo = imageViewer?.querySelector('video');
 const imageViewerClose = imageViewer?.querySelector('.image-viewer-close');
 const viewableImages = document.querySelectorAll(
-  '.travel-visual img, .beer-feature img, .beer-visual img, .freelance-gallery img, .mt-visual img'
+  '.travel-visual img, .beer-feature img, .beer-visual img, .freelance-gallery img, .mt-visual img, .thunder-visual img'
 );
 
 function closeImageViewer() {

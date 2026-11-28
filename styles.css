@@ -1539,33 +1539,29 @@ h1 {
   background: #010626;
 }
 
-.thunder-feature img {
+.thunder-feature video {
   display: block;
   width: 100%;
   height: auto;
-  object-fit: cover;
+  aspect-ratio: 16 / 9;
+}
+
+.thunder-visual > .case-gallery-overview {
+  grid-column: 1 / -1;
+  max-width: 860px;
+  justify-self: center;
 }
 
 .thunder-visual {
   display: grid;
-  grid-template-columns: 1.25fr 0.9fr 0.9fr;
-  grid-auto-rows: clamp(220px, 18vw, 320px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(14px, 2vw, 28px);
 }
 
 .thunder-visual img {
   display: block;
   width: 100%;
-  height: 100%;
-  min-width: 0;
-  min-height: 0;
-  object-fit: cover;
-  background: #010626;
-}
-
-.thunder-visual-large {
-  grid-column: span 2;
-  grid-row: span 2;
+  height: auto;
 }
 
 .bonus-project {
@@ -2450,8 +2446,7 @@ h2 {
 
   .travel-visual,
   .hl-visual,
-  .beer-visual,
-  .thunder-visual {
+  .beer-visual {
     min-height: auto;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: auto;
@@ -2459,20 +2454,17 @@ h2 {
 
   .travel-visual > *,
   .hl-visual > *,
-  .beer-visual > *,
-  .thunder-visual > * {
+  .beer-visual > * {
     min-height: 260px;
   }
 
   .travel-collage-large,
   .beer-collage-large,
-  .thunder-visual-large,
   .hl-review,
   .hl-slide,
   .hl-dashboard,
   .hl-system,
-  .beer-visual > *,
-  .thunder-visual > * {
+  .beer-visual > * {
     grid-column: auto;
     grid-row: auto;
     width: 100%;
@@ -2886,7 +2878,6 @@ h2 {
   .travel-visual > *,
   .hl-visual > *,
   .beer-visual > *,
-  .thunder-visual > *,
   .freelance-gallery > * {
     min-height: 210px;
   }

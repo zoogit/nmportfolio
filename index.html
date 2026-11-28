@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=28" />
+  <link rel="stylesheet" href="styles.css?v=31" />
 </head>
 <body>
   <header class="site-header">
@@ -206,7 +206,7 @@
 
         <a class="case-study-card" id="tab-thunder" href="#panel-thunder" role="tab" aria-selected="false" aria-controls="panel-thunder" data-case-tab="thunder" aria-label="Open Thunder in the Territories case study">
           <div class="case-study-card-media">
-            <img src="Assets/TITT/case-study-cover.jpg" alt="Thunder in the Territories cover artwork" />
+            <img src="Assets/TITT/case-study-thumbnail.jpg" alt="Thunder in the Territories project mockup showing the title screen, territory map, and match booking interface" />
             <span class="case-study-card-corner" aria-hidden="true"><img src="Assets/TITT/titt.png" alt="" /></span>
           </div>
           <div class="case-study-card-caption">
@@ -533,8 +533,12 @@
           <p>Thunder in the Territories is an original game I conceived, designed, and am building myself. I designed the branding and visual communication, not just the game. You play the booker of a classic wrestling promotion, engineering the gimmicks, feuds, and angles that send a crowd home happy.</p>
         </div>
 
-        <div class="thunder-feature" aria-label="Thunder in the Territories featured image">
-          <img src="Assets/TITT/case-study-cover.jpg" alt="Thunder in the Territories game case study cover" />
+        <div class="thunder-feature">
+          <video controls playsinline preload="metadata" width="1280" height="720"
+            aria-label="Thunder in the Territories motion graphics">
+            <source src="Assets/TITT/motion-graphics.mp4" type="video/mp4" />
+            <a href="Assets/TITT/motion-graphics.mp4">Download the motion graphics video</a>
+          </video>
         </div>
 
         <div class="website-portal phone-portal" aria-label="Thunder in the Territories website portal">
@@ -593,9 +597,9 @@
         </div>
 
         <div class="case-visual thunder-visual" aria-label="Thunder in the Territories gameplay and presentation visuals">
-          <img class="thunder-visual-large" src="Assets/TITT/mapslide.jpg" alt="Thunder in the Territories map gameplay shown on laptop mockup" />
-          <img src="Assets/TITT/324.JPG" alt="Thunder in the Territories card-booking gameplay screen" />
-          <img src="Assets/TITT/435.JPG" alt="Thunder in the Territories match result gameplay screen" />
+          <img src="Assets/TITT/territory-map.jpg" width="1822" height="875" loading="lazy" alt="Territory map with arena locations and the current match card in the sidebar" />
+          <img src="Assets/TITT/match-booking.jpg" width="1865" height="896" loading="lazy" alt="Match booking interface with Opening, Middle, and Finish card slots above the player's hand" />
+          <img class="case-gallery-overview" src="Assets/TITT/game-showcase.jpg" width="860" height="539" loading="lazy" alt="Thunder in the Territories project mockup showing the title screen, territory map, and match booking interface" />
         </div>
       </div>
 
@@ -811,6 +815,6 @@
     <p>Design leadership, brand systems, and creative operations.</p>
   </footer>
 
-  <script src="script.js?v=14"></script>
+  <script src="script.js?v=15"></script>
 </body>
 </html>

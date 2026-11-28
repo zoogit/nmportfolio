@@ -136,7 +136,39 @@ dd {
   border: 0;
 }
 
+.case-motion {
+  margin: 26px 0;
+  background: #010626;
+}
+
+.case-motion video,
+.case-screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-motion video {
+  aspect-ratio: 16 / 9;
+}
+
+.case-screenshots > .case-gallery-overview {
+  grid-column: 1 / -1;
+  max-width: 860px;
+  justify-self: center;
+}
+
+.case-screenshots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
 @media (max-width: 760px) {
+  .case-screenshots {
+    grid-template-columns: 1fr;
+  }
+
   .design-system-callout {
     grid-template-columns: 1fr;
   }
